@@ -6,3 +6,9 @@ __pycache__/
 .idea/
 *.bin
 *.safetensors
+photomaker/bin/
+photomaker/include/
+photomaker/lib/
+photomaker/lib64/
+photomaker/share/
+photomaker/pyvenv.cfg
