@@ -53,7 +53,22 @@ style_list = [
         "name": "Line art",
         "prompt": "line art drawing {prompt} . professional, sleek, modern, minimalist, graphic, line art, vector graphics",
         "negative_prompt": "anime, photorealistic, 35mm film, deformed, glitch, blurry, noisy, off-center, deformed, cross-eyed, closed eyes, bad anatomy, ugly, disfigured, mutated, realism, realistic, impressionism, expressionism, oil, acrylic",
-    }
+    },
+    {
+        "name": "Watercolor",
+        "prompt": "watercolor painting of {prompt} . soft brush strokes, flowing pigments, delicate tones",
+        "negative_prompt": "photo, photorealistic, 3d, render, noisy, blurry, ugly",
+    },
+    {
+        "name": "Steampunk",
+        "prompt": "steampunk {prompt} . brass gears, Victorian style, intricate machinery, fantasy",
+        "negative_prompt": "modern, low quality, cartoon, simple, minimal",
+    },
+    {
+        "name": "Vintage Film",
+        "prompt": "vintage film photo of {prompt} . sepia tones, grainy texture, 35mm, retro style",
+        "negative_prompt": "digital, CGI, modern, low quality, cartoon",
+    },
 ]
 
 styles = {k["name"]: (k["prompt"], k["negative_prompt"]) for k in style_list}
