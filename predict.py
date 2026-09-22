@@ -91,6 +91,7 @@ class Predictor(BasePredictor):
             subfolder="",
             weight_name=os.path.basename(PHOTOMAKER_PATH),
             trigger_word="img",
+            pm_version="v1",
         )
         self.pipe.id_encoder.to(self.device)
 
