@@ -136,7 +136,8 @@ pipe.load_photomaker_adapter(
     os.path.dirname(photomaker_path),
     subfolder="",
     weight_name=os.path.basename(photomaker_path),
-    trigger_word="img"  # define the trigger word
+    trigger_word="img",  # define the trigger word
+    pm_version="v1",  # the checkpoint above is PhotoMaker v1; pass "v2" for photomaker-v2.bin
 )     
 
 pipe.scheduler = EulerDiscreteScheduler.from_config(pipe.scheduler.config)
